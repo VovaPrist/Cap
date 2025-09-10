@@ -1,0 +1,14 @@
+/Users/vova/Documents/TE24C/Cap/bin/Debug/net9.0/Cap
+/Users/vova/Documents/TE24C/Cap/bin/Debug/net9.0/Cap.deps.json
+/Users/vova/Documents/TE24C/Cap/bin/Debug/net9.0/Cap.runtimeconfig.json
+/Users/vova/Documents/TE24C/Cap/bin/Debug/net9.0/Cap.dll
+/Users/vova/Documents/TE24C/Cap/bin/Debug/net9.0/Cap.pdb
+/Users/vova/Documents/TE24C/Cap/obj/Debug/net9.0/Cap.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vova/Documents/TE24C/Cap/obj/Debug/net9.0/Cap.AssemblyInfoInputs.cache
+/Users/vova/Documents/TE24C/Cap/obj/Debug/net9.0/Cap.AssemblyInfo.cs
+/Users/vova/Documents/TE24C/Cap/obj/Debug/net9.0/Cap.csproj.CoreCompileInputs.cache
+/Users/vova/Documents/TE24C/Cap/obj/Debug/net9.0/Cap.dll
+/Users/vova/Documents/TE24C/Cap/obj/Debug/net9.0/refint/Cap.dll
+/Users/vova/Documents/TE24C/Cap/obj/Debug/net9.0/Cap.pdb
+/Users/vova/Documents/TE24C/Cap/obj/Debug/net9.0/Cap.genruntimeconfig.cache
+/Users/vova/Documents/TE24C/Cap/obj/Debug/net9.0/ref/Cap.dll
